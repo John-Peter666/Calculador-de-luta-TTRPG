@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Calculador de luta K&M</title>
+</head>
+
+<body>
+    <div class="quadrado-central">
+        <h1>Calculador de luta K&M</h1>
+        <div class="circulo-container">
+            <img src="daods maneirois.webp" alt="Descrição da Imagem" class="imagem-circular">
+        </div>
+
+        <div class="botao-container">
+            <button id="botao-regras">Regras de luta</button>
+            <button id="botao-calculadora">Calculadora de luta</button>
+        </div>
+
+        <div id="ConteudoRegras" class="oculto">
+            <h2>Some os status!</h2>
+            <p>Para que um ataque acerte um alvo, se torna necessário somar o número do resultado de um d6 com o número do seu status equivalente ao ataque.<br><br>
+                Se o resultado for maior que o resultado equivalente do alvo, o ataque acerta.<br><br>
+                Se for igual entre jogador e NPC, o jogador acerta.<br><br>
+                Se for igual entre jogadores, o ataque erra.<br><br>
+                A mesma regra é verdadeira para defesa.
+            </p>
+        </div>
+
+        <div id="conteudo-calculadora" class="oculto">
+
+            <h1>Legalll</h1>
+            <p>Calculadora de luta K&M</p>
+            <form>
+                <label for="forca">Força:</label>
+                <input type="number" id="forca" name="forca"><br><br>
+                <label for="destreza">Destreza:</label>
+                <input type="number" id="destreza" name="destreza"><br><br>
+                <label for="constituicao">Inteligência:</label>
+                <input type="number" id="inteligencia" name="constituicao"><br><br>
+                <button type="button" onclick="calcular()">Calcular</button>
+        </div>
+    </div>
+    <script src="funcionalidades.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,65 @@
+/* 1. Container para a Borda (usando background-image) */
+.circulo-container {
+    /* Dimensões do círculo (incluindo a borda de gradiente) */
+    width: 200px;
+    height: 200px;
+    
+    /* Deixa o container redondo */
+    border-radius: 50%;
+    
+    /* Centraliza na tela apenas para visualização */
+    margin: 50px auto; 
+    
+    /* Aplica o linear-gradient como fundo do container (que será a borda) */
+    background-image: linear-gradient(45deg, #ff9a9e 0%, #fecfef 99%);
+    
+    /* Garante que a imagem fique por cima e centralizada */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    /* Adiciona sombra ou efeito se quiser */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+/* 2. Imagem Circular */
+.imagem-circular {
+    /* Dimensões menores que o container para criar o espaço da borda */
+    width: 180px;
+    height: 180px;
+    
+    /* Deixa a imagem redonda */
+    border-radius: 50%;
+    
+    /* Garante que a imagem preencha o espaço sem distorção */
+    object-fit: cover;
+    
+    /* Cria um pequeno espaço de cor sólida entre a imagem e a borda gradiente */
+    /* Cor de fundo igual à cor do site ou branca para destaque */
+    border: 5px solid white; 
+}
+
+body{
+    display: flex;
+    align-items: center;
+    background-color: #e15151;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 20px;
+}
+
+.quadrado-central {
+    background-color: #ffffff29;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+    margin: auto;
+}
+
+.oculto {
+    display: none;
+}
+
+
+
